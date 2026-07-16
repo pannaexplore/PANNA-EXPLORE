@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gallery — GlobalExplore</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-nav-href="gallery.html">
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo" id="logo" style="color:inherit;">PANNA<span class="accent">EXPLORE</span></a>
+    <nav class="main-nav" id="main-nav"><!-- filled by chrome.js --></nav>
+    <div class="header-actions">
+      <div id="auth-slot" class="auth-slot"><!-- filled by auth.js --></div>
+      <a class="btn btn-primary" href="index.html#discover">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Gallery</div>
+    <p class="eyebrow">Field Notes</p>
+    <h1>Moments from the Reserve</h1>
+    <p>Tigers on the move, gharials basking on the Ken, waterfalls in full flow — a look at what's waiting for you in Panna.</p>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="container">
+    <div class="gallery-filters" id="gallery-filters">
+      <button type="button" class="gallery-filter active" data-filter="all">All</button>
+      <button type="button" class="gallery-filter" data-filter="wildlife">Wildlife</button>
+      <button type="button" class="gallery-filter" data-filter="water">Rivers & Waterfalls</button>
+      <button type="button" class="gallery-filter" data-filter="landscape">Landscapes</button>
+    </div>
+
+    <div class="gallery-grid" id="gallery-grid">
+      <div class="gallery-item" data-category="wildlife">
+        <img src="https://picsum.photos/seed/tiger1/500/650" alt="Royal Bengal Tiger walking through dry forest" />
+        <div class="gallery-caption">Royal Bengal Tiger, Hinauta Core Zone</div>
+      </div>
+      <div class="gallery-item" data-category="water">
+        <img src="https://picsum.photos/seed/kenboat/500/380" alt="Boat safari on the Ken River at dusk" />
+        <div class="gallery-caption">Dusk boat safari, Ken River</div>
+      </div>
+      <div class="gallery-item" data-category="landscape">
+        <img src="https://picsum.photos/seed/vindhyan/500/560" alt="Vindhyan plateau gorge landscape" />
+        <div class="gallery-caption">Vindhyan plateau gorges</div>
+      </div>
+      <div class="gallery-item" data-category="water">
+        <img src="https://picsum.photos/seed/brihaspatiwf/500/700" alt="Brihaspati Kund waterfall cascading into a gorge" />
+        <div class="gallery-caption">Brihaspati Kund, 400ft drop</div>
+      </div>
+      <div class="gallery-item" data-category="wildlife">
+        <img src="https://picsum.photos/seed/gharial2/500/420" alt="Gharial basking on a sandbar" />
+        <div class="gallery-caption">Gharials at Ken Gharial Sanctuary</div>
+      </div>
+      <div class="gallery-item" data-category="landscape">
+        <img src="https://picsum.photos/seed/ranehcanyon/500/600" alt="Multi-colored granite canyon at Raneh Falls" />
+        <div class="gallery-caption">The pink-granite canyon, Raneh Falls</div>
+      </div>
+      <div class="gallery-item" data-category="wildlife">
+        <img src="https://picsum.photos/seed/leopard1/500/460" alt="Leopard resting on a rock" />
+        <div class="gallery-caption">Leopard sighting near Hinauta</div>
+      </div>
+      <div class="gallery-item" data-category="water">
+        <img src="https://picsum.photos/seed/pandavcave/500/640" alt="Pandav Falls cascading past ancient caves" />
+        <div class="gallery-caption">Pandav Falls & the rock-cut caves</div>
+      </div>
+      <div class="gallery-item" data-category="landscape">
+        <img src="https://picsum.photos/seed/dryforest/500/500" alt="Dry deciduous forest at sunrise" />
+        <div class="gallery-caption">Sunrise over the core zone</div>
+      </div>
+      <div class="gallery-item" data-category="wildlife">
+        <img src="https://picsum.photos/seed/vulturecliff/500/380" alt="Vultures perched on a cliff" />
+        <div class="gallery-caption">Vulture cliff, Hinauta</div>
+      </div>
+      <div class="gallery-item" data-category="water">
+        <img src="https://picsum.photos/seed/kenmeeting/500/560" alt="Ken and Khudar rivers meeting point" />
+        <div class="gallery-caption">Where the Ken meets the Khudar</div>
+      </div>
+      <div class="gallery-item" data-category="landscape">
+        <img src="https://picsum.photos/seed/campfire/500/480" alt="Evening camp near the reserve" />
+        <div class="gallery-caption">Evenings at camp</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Want to Capture Moments Like These?</h2>
+    <p>Pick a destination and we'll match you with the right safari, guide, and season.</p>
+    <a class="btn btn-primary" href="index.html#destinations">Plan Your Trip</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div id="footer-columns" style="display:contents;"><!-- filled by chrome.js --></div>
+      <div class="footer-col">
+        <h4>Join Our Journey</h4>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="your.email@example.com" required />
+          <button type="submit" class="btn btn-primary">Subscribe for Exclusive Deals</button>
+        </form>
+        <div class="hq-card">
+          <div class="hq-map" id="hq-map"></div>
+          <div class="hq-info">
+            <strong id="hq-label">Headquarters</strong><br/>
+            <span id="hq-note"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom" id="footer-bottom"></div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/live-map.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/site-enhance.js"></script>
+<script src="js/chrome.js"></script>
+<script>
+  document.getElementById('gallery-filters').addEventListener('click', (e) => {
+    const btn = e.target.closest('.gallery-filter');
+    if (!btn) return;
+    document.querySelectorAll('.gallery-filter').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      const show = filter === 'all' || item.dataset.category === filter;
+      item.style.display = show ? '' : 'none';
+    });
+  });
+</script>
+</body>
+</html>

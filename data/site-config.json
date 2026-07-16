@@ -1,0 +1,109 @@
+{
+  "nav": [
+    {
+      "label": "Discover",
+      "href": "#discover"
+    },
+    {
+      "label": "Destinations",
+      "href": "#destinations",
+      "hasDropdown": true
+    },
+    {
+      "label": "Live Map",
+      "href": "#live-map-section"
+    },
+    {
+      "label": "Testimonials",
+      "href": "#testimonials"
+    },
+    {
+      "label": "Gallery",
+      "href": "gallery.html"
+    },
+    {
+      "label": "About",
+      "href": "about.html"
+    },
+    {
+      "label": "Contact",
+      "href": "contact.html"
+    }
+  ],
+  "hero": {
+    "titleLine1": "Where the River Meets the Roar: ",
+    "titleLine2Regular": "Unveil the Wilderness of ",
+    "titleLine2Accent": "Panna Tiger Reserve."
+  },
+  "features": [
+    {
+      "title": "Handpicked Stays",
+      "icon": "hotel",
+      "text": "Exceptional comfort and unique accommodations for your journey.",
+      "rating": 4.8
+    },
+    {
+      "title": "Local Expertise",
+      "icon": "map",
+      "text": "Insider knowledge and authentic experiences from local guides."
+    },
+    {
+      "title": "24/7 Customer Support",
+      "icon": "support",
+      "text": "Peace of mind on every trip, day or night."
+    }
+  ],
+  "footer": {
+    "columns": [
+      {
+        "heading": "Explore",
+        "links": [
+          {
+            "label": "Discover",
+            "href": "#discover"
+          },
+          {
+            "label": "Destinations",
+            "href": "#destinations"
+          },
+          {
+            "label": "Live Map",
+            "href": "#live-map-section"
+          },
+          {
+            "label": "Testimonials",
+            "href": "#testimonials"
+          }
+        ]
+      },
+      {
+        "heading": "Company",
+        "links": [
+          {
+            "label": "About Us",
+            "href": "about.html"
+          },
+          {
+            "label": "Gallery",
+            "href": "gallery.html"
+          },
+          {
+            "label": "Contact",
+            "href": "contact.html"
+          },
+          {
+            "label": "My Account",
+            "href": "login.html"
+          }
+        ]
+      }
+    ],
+    "headquarters": {
+      "label": "Headquarters",
+      "note": "26° 51' 0' N, 80° 56' 59' E",
+      "lat": 26.850,
+      "lng": 80.949
+    },
+    "copyright": "© 2026 GlobalExplore Ltd. All rights reserved."
+  }
+}

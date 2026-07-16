@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — GlobalExplore</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-nav-href="contact.html">
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo" id="logo" style="color:inherit;">PANNA<span class="accent">EXPLORE</span></a>
+    <nav class="main-nav" id="main-nav"><!-- filled by chrome.js --></nav>
+    <div class="header-actions">
+      <div id="auth-slot" class="auth-slot"><!-- filled by auth.js --></div>
+      <a class="btn btn-primary" href="index.html#discover">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+    <p class="eyebrow">Get In Touch</p>
+    <h1>Plan Your Trip With a Local Guide</h1>
+    <p>Questions about permits, timing, or which safari fits you best? Send us a message and a naturalist will reply within one business day.</p>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="container contact-layout">
+    <div>
+      <h2 class="section-title" style="text-align:left;margin-bottom:22px;">Reach Us Directly</h2>
+      <div class="contact-info-list">
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📍</div>
+          <div>
+            <h4>Office</h4>
+            <p>Madhya Pradesh Tourism Corridor, Panna, MP 488001, India</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">✉️</div>
+          <div>
+            <h4>Email</h4>
+            <p>hello@globalexplore.example</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📞</div>
+          <div>
+            <h4>Phone</h4>
+            <p>+91 98765 43210 (9am – 7pm IST)</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">🕐</div>
+          <div>
+            <h4>Safari Booking Hours</h4>
+            <p>Gates open 6am and 3pm daily, seasonal closures July–Sept</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-map" id="contact-map"></div>
+    </div>
+
+    <div class="contact-form-card">
+      <h2 style="font-family:var(--font-display);text-transform:uppercase;color:var(--navy);margin:0 0 6px;font-size:1.2rem;">Send a Message</h2>
+      <p style="color:var(--text-muted);font-size:0.85rem;margin:0 0 20px;">We usually reply the same day.</p>
+      <form id="contact-form">
+        <div class="form-field">
+          <label for="contact-name">Full Name</label>
+          <input type="text" id="contact-name" name="name" required placeholder="Jane Doe" />
+        </div>
+        <div class="form-field">
+          <label for="contact-email">Email</label>
+          <input type="email" id="contact-email" name="email" required placeholder="jane@example.com" />
+        </div>
+        <div class="form-field">
+          <label for="contact-topic">What's this about?</label>
+          <select id="contact-topic" name="topic">
+            <option>Booking a safari</option>
+            <option>Group / custom itinerary</option>
+            <option>Existing reservation</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" name="message" rows="4" required placeholder="Tell us your travel dates and what you're hoping to see..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+        <div class="form-status" id="contact-status"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div id="footer-columns" style="display:contents;"><!-- filled by chrome.js --></div>
+      <div class="footer-col">
+        <h4>Join Our Journey</h4>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="your.email@example.com" required />
+          <button type="submit" class="btn btn-primary">Subscribe for Exclusive Deals</button>
+        </form>
+        <div class="hq-card">
+          <div class="hq-map" id="hq-map"></div>
+          <div class="hq-info">
+            <strong id="hq-label">Headquarters</strong><br/>
+            <span id="hq-note"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom" id="footer-bottom"></div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/live-map.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/site-enhance.js"></script>
+<script src="js/chrome.js"></script>
+<script>
+  // Small teaser map for the office location — same reusable LiveMap module
+  document.addEventListener('DOMContentLoaded', () => {
+    LiveMap.init('contact-map', {
+      center: [24.72, 80.19],
+      zoom: 9,
+      points: [{ id: 'office', lat: 24.72, lng: 80.19, popupHtml: '<b>GlobalExplore Office</b><br/>Panna, MP' }]
+    });
+  });
+
+  // Contact form: validated client-side and confirmed in the UI.
+  // Hook this up to your email/CRM endpoint when you have a backend.
+  document.getElementById('contact-form').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const status = document.getElementById('contact-status');
+    const form = e.target;
+    if (!form.checkValidity()) {
+      status.textContent = 'Please fill in all required fields with a valid email.';
+      status.className = 'form-status error';
+      return;
+    }
+    const name = document.getElementById('contact-name').value.trim();
+    status.textContent = `Thanks, ${name}! Your message has been received — we'll reply by email shortly.`;
+    status.className = 'form-status success';
+    form.reset();
+  });
+</script>
+</body>
+</html>

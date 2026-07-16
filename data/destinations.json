@@ -1,0 +1,117 @@
+[
+  {
+  "id": "hinauta",
+  "name": "Hinauta Core Zone",
+  "category": "Wildlife Safari & Tiger Tracking",
+  "rating": 4.8,
+  "priceLabel": "Starting at ₹1,500 per permit",
+  "duration": "3 - 4 hours per safari",
+  "description": "Traverse the rugged, rocky terrains and dry deciduous forests of the Vindhyan plateau. Track the majestic Royal Bengal Tiger, spot elusive leopards, and explore spectacular wilderness gorges and waterfalls.",
+  "highlights": [
+    "Royal Bengal Tiger and Indian Leopard tracking",
+    "Spectacular Vindhyan plateau gorges and seasonal waterfalls",
+    "Vulture cliff sightings and deep forest birdwatching"
+  ],
+  "lat": 24.5245,
+  "lng": 80.0528,
+  "colorFrom": "#4a3c31",
+  "colorTo": "#cfa053",
+  "image": "https://picsum.photos/seed/panna/700/500"
+
+  },
+  {
+  "id": "ken_river",
+  "name": "Ken River Boating Site",
+  "category": "Boat Safari & Riverine Birdwatching",
+  "rating": 4.9,
+  "priceLabel": "Starting at ₹1,200 per boat",
+  "duration": "1 - 2 hours per ride",
+  "description": "Glide serenely over the calm waters of the Ken River with an expert naturalist. Observe critically endangered gharials basking on the sandbars, spot migratory waterbirds, and watch the rugged cliffs glow at dusk.",
+  "highlights": [
+    "Scenic dusk row-boat safaris along deep forest banks",
+    "Gharial and Mugger crocodile riverbank sightings",
+    "Birdwatching for Eurasian eagle-owls, storks, and kingfishers"
+  ],
+  "lat": 24.6305,
+  "lng": 79.9817,
+  "colorFrom": "#1b4d3e",
+  "colorTo": "#4682b4",
+  "image": "https://picsum.photos/seed/kenriver/700/500"
+},
+ {
+  "id": "pandav_falls",
+  "name": "Pandav Falls and Caves",
+  "category": "Historical & Nature Excursion",
+  "rating": 4.6,
+  "priceLabel": "Starting at ₹50 per person",
+  "duration": "2 - 3 hours",
+  "description": "Descend into a lush, bowl-shaped valley where a perennial spring cascades down 100 feet into a tranquil green pool. Explore the ancient stone-cut caves, which legend holds shielded the Pandava brothers during their exile.",
+  "highlights": [
+    "100-foot natural waterfall fed by local mountain springs",
+    "Ancient rock-cut caves rich in Mahabharata mythology",
+    "Scenic forest stairs and vibrant fern-covered mist zones"
+  ],
+  "lat": 24.6341,
+  "lng": 80.0383,
+  "colorFrom": "#2d3a22",
+  "colorTo": "#556b2f",
+  "image": "https://picsum.photos/seed/pandavfalls/700/500"
+},
+{
+  "id": "ghariyal_sanctuary",
+  "name": "Ken Gharial Sanctuary",
+  "category": "Reptile Conservation & Trekking",
+  "rating": 4.7,
+  "priceLabel": "Starting at ₹100 per person",
+  "duration": "2 - 3 hours",
+  "description": "Visit the protected breeding ground where the Ken and Khudar rivers meet. Watch prehistoric gharials and mugger crocodiles basking on sunlit rocks, explore wilderness trails, and witness the dramatic Raneh Falls canyon nearby.",
+  "highlights": [
+    "Close-up views of endangered gharials in their natural river habitat",
+    "Stunning views of the crystalline pure Ken river meeting lush forests",
+    "Birdwatching for rare raptors, vultures, and fish-eagles on the cliffs"
+  ],
+  "lat": 24.8778,
+  "lng": 79.9167,
+  "colorFrom": "#2c4c38",
+  "colorTo": "#6b8e23",
+  "image": "https://picsum.photos/seed/ghariyal/700/500"
+},
+ {
+  "id": "brihaspati_kund",
+  "name": "Brihaspati Kund Waterfall",
+  "category": "Adventure & Geological Trekking",
+  "rating": 4.8,
+  "priceLabel": "Free entry (Guide recommended)",
+  "duration": "4 - 5 hours",
+  "description": "Trekkers' paradise known as the Niagara Falls of Bundelkhand. Marvel at the jaw-dropping 400-foot waterfall cascading into a massive circular gorge, explore ancient rock shelters, and visit the serene cave temple dedicated to Lord Brihaspati.",
+  "highlights": [
+    "Massive 400-foot sheer drop waterfall into a deep geological bowl",
+    "Scenic valley trek passing through ancient rock paintings and ruins",
+    "Panoramic views of the rugged Vindhyan forest landscape from the cliff edge"
+  ],
+  "lat": 24.8967,
+  "lng": 80.4492,
+  "colorFrom": "#3e5c5c",
+  "colorTo": "#778899",
+  "image": "https://picsum.photos/seed/brihaspati/700/500"
+},
+ {
+  "id": "raneh_falls",
+  "name": "Raneh Falls Canyon",
+  "category": "Geological Wonder & Waterfall",
+  "rating": 4.8,
+  "priceLabel": "Starting at ₹100 per person",
+  "duration": "2 - 3 hours",
+  "description": "Witness the spectacular multi-colored canyon carved out of pure igneous rocks by the Ken River. Marvel at the 90-foot deep gorge lined with crystalline granite in shades of pink, red, and grey, creating a mini-Grand Canyon effect.",
+  "highlights": [
+    "Stunning 5-kilometer-long canyon made of unique multi-colored granite rocks",
+    "Breathtaking views of the Ken River cascading down a series of waterfalls",
+    "Spotting wild animals and rare vultures nesting on the sheer canyon cliffs"
+  ],
+  "lat": 24.8778,
+  "lng": 79.9167,
+  "colorFrom": "#8b5a2b",
+  "colorTo": "#cd853f",
+  "image": "https://picsum.photos/seed/ranehfalls/700/500"
+}
+]

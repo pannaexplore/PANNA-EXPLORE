@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Sarah J.",
+    "initials": "SJ",
+    "rating": 5,
+    "quote": "GlobalExplore made our dream trip a reality! The map features helped us find hidden gems.",
+    "timeAgo": "4 weeks ago"
+  },
+  {
+    "name": "Mark L.",
+    "initials": "ML",
+    "rating": 5,
+    "quote": "Excellent service. The live coordinates on the map and the interactive pins are truly innovative for travel planning.",
+    "timeAgo": "2 months ago"
+  },
+  {
+    "name": "Aisha K.",
+    "initials": "AK",
+    "rating": 5,
+    "quote": "As a frequent traveler, I love how this site integrates maps directly with booking. Seamless and beautifully designed.",
+    "timeAgo": "5 months ago"
+  }
+]

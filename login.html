@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Log In — GlobalExplore</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-nav-href="login.html">
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo" id="logo" style="color:inherit;">PANNA<span class="accent">EXPLORE</span></a>
+    <nav class="main-nav" id="main-nav"><!-- filled by chrome.js --></nav>
+    <div class="header-actions">
+      <div id="auth-slot" class="auth-slot"><!-- filled by auth.js --></div>
+      <a class="btn btn-primary" href="index.html#discover">Book Now</a>
+    </div>
+  </div>
+</header>
+
+<section class="auth-page-section">
+  <div class="container" style="display:flex;justify-content:center;">
+    <div class="auth-card">
+
+      <div id="auth-loggedin-view" style="display:none;text-align:center;">
+        <div class="auth-success-panel visible">
+          <div class="confirm-icon">✔</div>
+          <h2 id="loggedin-heading">You're logged in</h2>
+          <p class="auth-sub" id="loggedin-sub"></p>
+          <a class="btn btn-primary" href="index.html">Go to Homepage</a>
+          <p class="auth-note"><button type="button" id="loggedin-logout" class="auth-logout" style="font-size:0.8rem;">Log out instead</button></p>
+        </div>
+      </div>
+
+      <div id="auth-forms-view">
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-tab="login">Log In</button>
+          <button type="button" class="auth-tab" data-tab="register">Create Account</button>
+        </div>
+
+        <!-- LOGIN -->
+        <div class="auth-form active" id="login-form-wrap">
+          <h2>Welcome Back</h2>
+          <p class="auth-sub">Log in to manage your bookings and saved trips.</p>
+          <div class="auth-error" id="login-error"></div>
+          <form id="login-form">
+            <label for="login-email">Email
+              <input type="email" id="login-email" name="email" required autocomplete="username" placeholder="jane@example.com" />
+            </label>
+            <label for="login-password">Password
+              <input type="password" id="login-password" name="password" required autocomplete="current-password" placeholder="••••••••" />
+            </label>
+            <button type="submit" class="btn btn-primary form-submit">Log In</button>
+          </form>
+          <p class="auth-note">Don't have an account? <a href="#" data-switch-to="register" style="color:var(--teal);font-weight:600;">Create one</a>.</p>
+        </div>
+
+        <!-- REGISTER -->
+        <div class="auth-form" id="register-form-wrap">
+          <h2>Create Your Account</h2>
+          <p class="auth-sub">Save destinations, speed through booking, and track your trips.</p>
+          <div class="auth-error" id="register-error"></div>
+          <form id="register-form">
+            <label for="register-name">Full Name
+              <input type="text" id="register-name" name="name" required autocomplete="name" placeholder="Jane Doe" />
+            </label>
+            <label for="register-email">Email
+              <input type="email" id="register-email" name="email" required autocomplete="username" placeholder="jane@example.com" />
+            </label>
+            <label for="register-password">Password
+              <input type="password" id="register-password" name="password" required autocomplete="new-password" placeholder="At least 8 characters" minlength="8" />
+            </label>
+            <p class="password-hint">Use at least 8 characters. We store only a salted hash of your password, never the password itself.</p>
+            <button type="submit" class="btn btn-primary form-submit">Create Account</button>
+          </form>
+          <p class="auth-note">Already have an account? <a href="#" data-switch-to="login" style="color:var(--teal);font-weight:600;">Log in</a>.</p>
+        </div>
+      </div>
+
+      <p class="auth-note">This is a demo account system: your details are stored securely (hashed, salted) in this browser only, not on a server.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div id="footer-columns" style="display:contents;"><!-- filled by chrome.js --></div>
+      <div class="footer-col">
+        <h4>Join Our Journey</h4>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="your.email@example.com" required />
+          <button type="submit" class="btn btn-primary">Subscribe for Exclusive Deals</button>
+        </form>
+        <div class="hq-card">
+          <div class="hq-map" id="hq-map"></div>
+          <div class="hq-info">
+            <strong id="hq-label">Headquarters</strong><br/>
+            <span id="hq-note"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom" id="footer-bottom"></div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/live-map.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/site-enhance.js"></script>
+<script src="js/chrome.js"></script>
+<script src="js/login-page.js"></script>
+</body>
+</html>

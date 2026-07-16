@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GlobalExplore — Curating Your Perfect Adventure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+<header class="site-header">
+  <div class="container">
+    <div class="logo" id="logo">PANNA<span class="accent">EXPLORE</span></div>
+
+    <nav class="main-nav" id="main-nav"><!-- filled by main.js from site-config.json --></nav>
+
+    <div class="header-actions">
+      <div id="auth-slot" class="auth-slot"><!-- filled by auth.js --></div>
+      <button class="btn btn-primary" id="book-now-btn">Book Now</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="discover">
+  <div class="container hero-content">
+    <h1 id="hero-title"><!-- filled by main.js --></h1>
+
+    <div class="search-widget">
+      <div class="search-field" id="where-field">
+        <label>Where to?</label>
+        <div class="value"><span>🧭</span><span id="where-value">Choose a destination</span><span class="caret">▾</span></div>
+        <ul class="where-dropdown" id="where-dropdown"><!-- filled from destinations.json --></ul>
+      </div>
+
+      <div class="search-field">
+        <label>When?</label>
+        <div class="value"><span>📅</span><input type="date" style="border:none;background:transparent;font:inherit;padding:0;width:100%;" /></div>
+      </div>
+
+      <div class="search-field guests-field" id="guests-field">
+        <label>Guests</label>
+        <div class="value"><span>👥</span><span id="guests-value">2 Guests</span><span class="caret">▾</span></div>
+        <div class="stepper">
+          <button type="button" data-step="-1">−</button>
+          <span id="guests-count">2</span>
+          <button type="button" data-step="1">+</button>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" id="find-adventure-btn">Find Your Adventure</button>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="features-section">
+  <div class="container">
+    <h2 class="section-title" id="curating-title">GlobalExplore: Curating Your Perfect Adventure</h2>
+    <div class="features-grid" id="features-grid"><!-- filled by main.js --></div>
+  </div>
+</section>
+
+<section class="section reveal" id="destinations">
+  <div class="container">
+    <h2 class="section-title">Discover Your Next Adventure: Featured Destinations</h2>
+    <div class="destinations-grid" id="destinations-grid"><!-- filled by main.js from destinations.json --></div>
+  </div>
+</section>
+
+<section class="section map-section reveal" id="live-map-section">
+  <div class="container">
+    <h2 class="section-title">Explore Your Destinations in Real-Time: Live Map Integration <span class="live-badge"><span class="live-dot"></span>Live</span></h2>
+    <div class="map-layout">
+      <div class="destination-feed">
+        <h3>Live Destination Feed</h3>
+        <div id="feed-list"><!-- filled by main.js --></div>
+      </div>
+      <div class="map-canvas" id="main-map"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal" id="testimonials">
+  <div class="container">
+    <h2 class="section-title">Client Testimonials</h2>
+
+    <div class="social-strip">
+      <div class="social-tags">
+        <span>📷 Travelgram</span>
+        <span>📍 Pinpoint</span>
+        <span>#GlobalExplore</span>
+      </div>
+      <div class="social-photos" id="social-photos"><!-- filled by main.js --></div>
+      <div class="verified-badge"><span class="check">✔</span> Verified Reviews</div>
+    </div>
+
+    <div class="testimonials-grid" id="testimonials-grid"><!-- filled by main.js from testimonials.json --></div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div id="footer-columns" style="display:contents;"><!-- filled by main.js, one .footer-col per JSON entry --></div>
+
+      <div class="footer-col">
+        <h4>Join Our Journey</h4>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="your.email@example.com" required />
+          <button type="submit" class="btn btn-primary">Subscribe for Exclusive Deals</button>
+        </form>
+
+        <div class="hq-card">
+          <div class="hq-map" id="hq-map"></div>
+          <div class="hq-info">
+            <strong id="hq-label">Headquarters</strong><br/>
+            <span id="hq-note"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom" id="footer-bottom"></div>
+  </div>
+</footer>
+
+<div class="modal-overlay" id="modal-overlay">
+  <div class="modal" id="modal-box" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modal-close" aria-label="Close">✕</button>
+    <div id="modal-body"><!-- filled by main.js templates --></div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<script src="js/live-map.js"></script>
+
+<script src="js/auth.js"></script>
+
+<script src="js/site-enhance.js"></script>
+
+<script src="js/main.js"></script>
+</body>
+</html>
